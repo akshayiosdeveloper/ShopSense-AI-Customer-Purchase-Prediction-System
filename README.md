@@ -1,37 +1,207 @@
-# ShopSense AI – Customer Purchase Prediction System
+# 🛍️ ShopSense AI — Customer Purchase Prediction System
 
-## 🚀 Overview
+An end-to-end Machine Learning system that predicts whether a customer will purchase a product based on demographic data. The project includes a trained ML model, a FastAPI backend, and a fully functional iOS app built using SwiftUI.
 
-ShopSense AI predicts whether a customer will purchase a product using machine learning.
+---
 
-## 🧠 Features
+## 🚀 Project Overview
 
-- Data preprocessing (scaling, encoding, pipelines)
-- Model training & evaluation
-- Hyperparameter tuning
-- Model persistence
-- REST API (Flask/FastAPI)
-- iOS frontend for predictions
+ShopSense AI is designed to simulate a real-world ML product:
 
-## 🛠️ Tech Stack
+- Takes customer input (Age, Salary, Gender)
+- Predicts purchase behavior using a trained ML model
+- Provides real-time predictions via API
+- Integrated with an iOS mobile application
 
-- Python (scikit-learn, pandas, numpy)
-- FastAPI (for backend)
-- iOS (Swift, UIKit/SwiftUI)
-- Git & GitHub
+---
 
-## 📊 Model
+## 🧠 Machine Learning
 
-- Logistic Regression / Random Forest
-- Accuracy: XX%
-- Cross-validation applied
+### Model Pipeline
 
-## 📱 App Preview
+- Data preprocessing (scaling, encoding)
+- Feature engineering using pipelines
+- Model training using:
+  - Logistic Regression
+  - Random Forest
 
-(Add screenshots later)
+- Hyperparameter tuning using GridSearchCV
 
-## 🔗 Future Improvements
+### Final Model Performance
 
-- Add deep learning model
-- Deploy on cloud (AWS/GCP)
-- Add real-time user data tracking
+| Metric           | Score |
+| ---------------- | ----- |
+| Train Accuracy   | ~78%  |
+| Test Accuracy    | ~67%  |
+| Cross Validation | ~76%  |
+
+### Key Learnings
+
+- Real-world data contains noise
+- Overfitting must be handled carefully
+- Hyperparameter tuning improves generalization
+- Perfect accuracy is not always desirable
+
+---
+
+## 🌐 Backend (FastAPI)
+
+- Built REST API using FastAPI
+- Endpoint: `/predict`
+- Accepts JSON input and returns prediction
+
+### Sample Request
+
+```json
+{
+  "Gender": "Male",
+  "Age": 45,
+  "EstimatedSalary": 80000
+}
+```
+
+### Sample Response
+
+```json
+{
+  "prediction": 1,
+  "result": "Will Purchase"
+}
+```
+
+---
+
+## 📱 iOS Application (SwiftUI)
+
+Built a clean and responsive iOS app with:
+
+- Input fields for Age, Salary, Gender
+- API integration using URLSession
+- MVVM architecture
+- Keyboard handling using FocusState
+- Loader and error handling
+
+### Features
+
+- Real-time prediction
+- Clean UI design
+- Loading indicator
+- Input validation
+- Smooth UX interactions
+
+---
+
+## 🏗️ Architecture
+
+```
+iOS App (SwiftUI)
+        ↓
+FastAPI Backend
+        ↓
+Trained ML Model (scikit-learn)
+```
+
+---
+
+## 📂 Project Structure
+
+```
+shopsense-ai/
+│
+├── api/
+│   └── app.py
+│
+├── model/
+│   └── model.pkl
+│
+├── ios-app/
+│   └── SwiftUI Code
+│
+├── notebooks/
+│   └── training.ipynb
+│
+├── requirements.txt
+└── README.md
+```
+
+---
+
+## 🎥 Demo
+
+👉 [Watch Demo Video](https://example.com/demo-video)
+
+_(Replace with your actual video link)_
+
+---
+
+## 📸 Screenshots
+
+### 🔹 Input Screen
+
+![Input Screen](assets/screenshots/input.png)
+
+### 🔹 Prediction Result
+
+![Result Screen](assets/screenshots/result.png)
+
+### 🔹 Loading State
+
+![Loading Screen](assets/screenshots/result2.png)
+
+_(Replace with actual screenshots later)_
+
+---
+
+## ⚙️ Setup Instructions
+
+### Backend
+
+```bash
+pip install -r requirements.txt
+uvicorn api.app:app --reload
+```
+
+---
+
+### iOS App
+
+- Open project in Xcode
+- Replace API URL with your backend URL
+- Run on simulator or device
+
+---
+
+## 💼 Deployment
+
+- Backend tested locally and prepared for cloud deployment
+- Previously deployed using cloud platforms (Render / Railway)
+- Can be deployed easily using FastAPI-compatible hosting
+
+---
+
+## 🧠 Key Highlights
+
+- End-to-end ML system (data → model → API → mobile app)
+- Real-world debugging and problem solving
+- Production-style architecture
+- Mobile + ML integration (rare and valuable skill)
+
+---
+
+## 🚀 Future Improvements
+
+- Deploy API permanently on cloud
+- Add user analytics dashboard
+- Store prediction history
+- Improve model with larger dataset
+- Add authentication
+
+---
+
+## 👨‍💻 Author
+
+Akshay Kumar
+
+---
+
+## ⭐ If you found this useful, consider giving a star!
