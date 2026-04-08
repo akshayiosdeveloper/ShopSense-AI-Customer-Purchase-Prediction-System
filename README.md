@@ -137,9 +137,13 @@ _(Replace with your actual video link)_
 ## 📸 Screenshots
 
 <p align="center">
+  <b>iOS app showing input, prediction result, and loading state</b>
+</p>
+
+<p align="center">
   <img src="assets/screenshots/input.png" width="260" height="540"/>
   <img src="assets/screenshots/result.png" width="260" height="540"/>
-  <img src="assets/screenshots/result1.png" width="260" height="540"/>
+  <img src="assets/screenshots/result2.png" width="260" height="540"/>
 </p>
 ---
 
