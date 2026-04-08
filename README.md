@@ -136,17 +136,23 @@ _(Replace with your actual video link)_
 
 ## 📸 Screenshots
 
+<p align="center">
+  <b>iOS app showing input, prediction result, and loading state</b>
+</p>
 ### 🔹 Input Screen
 
-![Input Screen](assets/screenshots/input.png)
+![Input Screen]
+<img src="assets/screenshots/input.png" width="260" height="540"/>
 
 ### 🔹 Prediction Result
 
-![Result Screen](assets/screenshots/result.png)
+![Result Screen]
+<img src="assets/screenshots/result.png" width="260" height="540"/>
 
 ### 🔹 Loading State
 
-![Loading Screen](assets/screenshots/result2.png)
+![Result Screen]
+<img src="assets/screenshots/result.png" width="260" height="540"/>
 
 _(Replace with actual screenshots later)_
 
