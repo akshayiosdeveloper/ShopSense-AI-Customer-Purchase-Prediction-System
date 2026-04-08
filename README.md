@@ -1,6 +1,25 @@
 # 🛍️ ShopSense AI — Customer Purchase Prediction System
 
-An end-to-end Machine Learning system that predicts whether a customer will purchase a product based on demographic data. The project includes a trained ML model, a FastAPI backend, and a fully functional iOS app built using SwiftUI.
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![SwiftUI](https://img.shields.io/badge/iOS-SwiftUI-orange)
+![Machine Learning](https://img.shields.io/badge/ML-Scikit--Learn-yellow)
+
+---
+
+## 🎯 Problem Statement
+
+Businesses need to identify potential customers who are likely to purchase a product.
+This project predicts customer purchase behavior based on demographic features like age, salary, and gender using machine learning.
+
+---
+
+## 💡 Why This Project?
+
+- Helps businesses target high-value customers
+- Improves marketing efficiency
+- Demonstrates real-world ML system design
+- Showcases end-to-end integration (ML + Backend + Mobile)
 
 ---
 
@@ -91,15 +110,39 @@ Built a clean and responsive iOS app with:
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ System Architecture
 
 ```
 iOS App (SwiftUI)
         ↓
-FastAPI Backend
+FastAPI Backend (REST API)
         ↓
-Trained ML Model (scikit-learn)
+ML Model (scikit-learn Pipeline)
 ```
+
+- iOS app collects user input
+- FastAPI backend processes the request
+- ML model predicts purchase behavior
+- Result is returned and displayed in the app
+
+---
+
+## 🔄 Prediction Flow
+
+1. User enters Age, Salary, Gender in iOS app
+2. Data is sent to FastAPI backend
+3. Backend converts input into DataFrame
+4. Trained ML model predicts outcome
+5. Result returned as JSON
+6. iOS app displays prediction
+
+---
+
+## 📥 Model Input Features
+
+- **Gender** → Categorical
+- **Age** → Numeric
+- **EstimatedSalary** → Numeric
 
 ---
 
@@ -143,8 +186,9 @@ _(Replace with your actual video link)_
 <p align="center">
   <img src="assets/screenshots/input.png" width="260" height="540"/>
   <img src="assets/screenshots/result.png" width="260" height="540"/>
-  <img src="assets/screenshots/result2.png" width="260" height="540"/>
+  <img src="assets/screenshots/result_part2.png" width="260" height="540"/>
 </p>
+
 ---
 
 ## ⚙️ Setup Instructions
@@ -168,9 +212,31 @@ uvicorn api.app:app --reload
 
 ## 💼 Deployment
 
-- Backend tested locally and prepared for cloud deployment
-- Previously deployed using cloud platforms (Render / Railway)
-- Can be deployed easily using FastAPI-compatible hosting
+- Backend tested locally and ready for deployment
+- Experience with platforms like Render and Railway
+- API can be deployed on FastAPI-compatible cloud services
+
+> Note: Demo currently runs via local setup + recorded video
+
+---
+
+## ⚠️ Challenges Faced
+
+- Handling model overfitting and improving generalization
+- Ensuring feature consistency between training and API
+- Debugging 500 Internal Server Errors in FastAPI
+- Fixing model path issues during deployment
+- Managing keyboard and UI state in SwiftUI
+
+---
+
+## 📚 Key Learnings
+
+- Importance of preprocessing in ML pipelines
+- Real-world debugging in API development
+- Building scalable architecture (ML + Backend + Mobile)
+- Implementing MVVM architecture in iOS apps
+- Handling asynchronous API calls in SwiftUI
 
 ---
 
