@@ -171,9 +171,7 @@ shopsense-ai/
 
 ## 🎥 Demo
 
-👉 [Watch Demo Video](https://example.com/demo-video)
-
-_(Replace with your actual video link)_
+👉 [Watch Demo Video](https://youtu.be/O7MP3EIqig0)
 
 ---
 
